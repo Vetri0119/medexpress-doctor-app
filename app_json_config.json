@@ -1,0 +1,66 @@
+{
+  "expo": {
+    "name": "MEDEXPRESS Doctor",
+    "slug": "medexpress-doctor",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "splash": {
+      "image": "./assets/splash.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#2563eb"
+    },
+    "assetBundlePatterns": [
+      "**/*"
+    ],
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.medexpress.doctor",
+      "infoPlist": {
+        "NSLocationWhenInUseUsageDescription": "MEDEXPRESS needs your location to navigate to patients and provide accurate distance estimates.",
+        "NSLocationAlwaysAndWhenInUseUsageDescription": "MEDEXPRESS needs your location to track you in real-time when you're en route to a patient.",
+        "NSCameraUsageDescription": "MEDEXPRESS needs camera access to upload your medical license.",
+        "NSPhotoLibraryUsageDescription": "MEDEXPRESS needs photo library access to upload your medical license."
+      }
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#2563eb"
+      },
+      "package": "com.medexpress.doctor",
+      "permissions": [
+        "ACCESS_COARSE_LOCATION",
+        "ACCESS_FINE_LOCATION",
+        "CAMERA",
+        "READ_EXTERNAL_STORAGE",
+        "WRITE_EXTERNAL_STORAGE"
+      ],
+      "config": {
+        "googleMaps": {
+          "apiKey": "YOUR_GOOGLE_MAPS_API_KEY_HERE"
+        }
+      }
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    },
+    "plugins": [
+      [
+        "expo-location",
+        {
+          "locationAlwaysAndWhenInUsePermission": "Allow MEDEXPRESS to use your location for patient navigation and real-time tracking."
+        }
+      ],
+      [
+        "expo-document-picker"
+      ]
+    ],
+    "extra": {
+      "eas": {
+        "projectId": "your-project-id"
+      }
+    }
+  }
+}
